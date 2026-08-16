@@ -1,0 +1,17 @@
+{
+  "number": 234,
+  "name": "aws-static-matcher",
+  "title": "AWS Static Matcher",
+  "niche": "deployable static service status page",
+  "target_user": "SaaS operators",
+  "primary_skill": "AWS configuration",
+  "secondary_skills": "Matcher, validation, documentation, privacy-aware sample data",
+  "stack": "devops",
+  "kind": "devops",
+  "workflow": "rank candidates to needs using transparent feature overlap for deployable static service status page.",
+  "input_data": "candidate and requirement records",
+  "expected_output": "ranked matches with explanations",
+  "uniqueness": "Domain aws-static addresses deployable static service status page; workflow matcher uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 24,
+  "workflow_index": 4
+}
